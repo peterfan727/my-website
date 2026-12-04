@@ -2,6 +2,11 @@ import '@testing-library/jest-dom'
 import { render, screen } from '@testing-library/react'
 import Page from '../app/page'
 
+jest.mock('../app/components/map', () => ({
+    __esModule: true,
+    default: () => null,
+}))
+
 // Mock global fetch
 global.fetch = jest.fn(() =>
     Promise.resolve({
