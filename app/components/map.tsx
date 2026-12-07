@@ -214,7 +214,11 @@ export default function Map(props: MapProps) {
                 submitButton.classList.add(styles.input, styles.buttonSecondary);
                 submitButton.addEventListener('click', () => {
                     if (markerRef.current && markerRef.current.position) {
-                        const pos = markerRef.current.position;
+                        const pos = markerRef.current.position as
+                            | google.maps.LatLng
+                            | google.maps.LatLngLiteral
+                            | google.maps.LatLngAltitude
+                            | google.maps.LatLngAltitudeLiteral;
                         const new_lat: number = typeof pos.lat === 'function' ? pos.lat() : Number(pos.lat);
                         const new_lng: number = typeof pos.lng === 'function' ? pos.lng() : Number(pos.lng);
 
