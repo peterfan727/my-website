@@ -42,7 +42,7 @@ overrides:
   "@vercel/static-config>ajv": ">=8.18.0"
   diff: ">=4.0.4"
   axios: ">=1.15.0"
-  minimatch: ">=11.0.1"
+  minimatch: ">=11.0.10"
   flatted: ">=3.4.2"
   picomatch: ">=4.0.4"
   protobufjs: ">=7.6.1"
