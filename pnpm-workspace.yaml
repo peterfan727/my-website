@@ -23,7 +23,7 @@ minimumReleaseAgeExclude:
   - sharp@0.35.5
 
 overrides:
-  undici: ">=8.12.2"
+  undici: ">=8.14.1"
   "@mapbox/node-pre-gyp@2.0.3>tar": "^8.0.2"
   sharp: ">=0.35.6"
   "@tootallnate/once": ">=2.0.1"
