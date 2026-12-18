@@ -2,7 +2,7 @@
   "name": "my-website",
   "version": "0.2.4",
   "private": true,
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": "22.x"
   },
@@ -46,10 +46,10 @@
     "autoprefixer": "^10.7.1",
     "chromadb": "^3.5.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.5.0",
+    "eslint-config-next": "^16.5.2",
     "firebase": "^12.19.0",
     "glob": "^15.0.0",
-    "next": "^16.5.0",
+    "next": "^16.5.2",
     "path-to-regexp": "^9.0.1",
     "postcss": "^8.5.34",
     "react": "^19.3.1",
